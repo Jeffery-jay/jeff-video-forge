@@ -1,155 +1,163 @@
 {
-  "title": "Compound Tax",
-  "format": "B",
+  "title": "Smart Meter Scare",
+  "format": "A",
   "duration_seconds": 60,
+  "hook": "Urgent WhatsApp voice note blasts: \"Ikeja Electric don announce — any meter wey no upgrade to Smart Meter by Friday, dem go disconnect am! No token go enter again!\"",
   "characters": [
+    "Voice Note (VN)",
     "Mama Tobi",
-    "Brother Chidi"
+    "Baba Tobi",
+    "Broda Chinedu",
+    "Alhaji Musa",
+    "Sister Funke",
+    "Landlord (Baba Compound)",
+    "NEPA Linesman (Emma)",
+    "IKEDC Supervisor"
   ],
-  "hook": "Mama Tobi asks Chidi to carry one small bag of rice upstairs. He agrees — and the 'help' never stops.",
   "scenes": [
     {
       "timing": "0-4s",
-      "speaker": "Mama Tobi",
-      "dialogue": "Chidi! Chidi! Come help me carry this rice upstairs nau. Just one bag.",
-      "caption_text": "One small bag 😅",
-      "sfx": "Compound ambience — distant generator hum, chickens",
-      "image_keyword": "Lagos compound veranda, Mama Tobi at doorway holding rice bag",
-      "text": "Chidi! Chidi! Come help me carry this rice upstairs nau. Just one bag."
+      "speaker": "Voice Note",
+      "dialogue": "Urgent! Ikeja Electric don announce — any meter wey no upgrade to Smart Meter by Friday, dem go disconnect am! No token go enter again! Forward to all groups!",
+      "caption_text": "URGENT: SMART METER DEADLINE FRIDAY",
+      "sfx": "WhatsApp voice note ping + urgent background noise",
+      "image_keyword": "phone screen playing voice note in dark corridor",
+      "text": "Urgent! Ikeja Electric don announce — any meter wey no upgrade to Smart Meter by Friday, dem go disconnect am! No token go enter again! Forward to all groups!"
     },
     {
       "timing": "4-8s",
-      "speaker": "Brother Chidi",
-      "dialogue": "Aunty Tobi, you know I no fit say no. Give me, I carry am fly.",
-      "caption_text": "Helpful neighbor mode 💪",
-      "sfx": "Footsteps on concrete stairs",
-      "image_keyword": "Brother Chidi smiling, taking rice bag from Mama Tobi",
-      "text": "Aunty Tobi, you know I no fit say no. Give me, I carry am fly."
+      "speaker": "Mama Tobi",
+      "dialogue": "Eh?! My freezer full of turkey for December! Tobi, run go buy token before dem block am!",
+      "caption_text": "MAMA TOBI PANICS OVER TURKEY",
+      "sfx": "Slippers slapping concrete, distant generator cough",
+      "image_keyword": "woman in wrapper rushing out of doorway",
+      "text": "Eh?! My freezer full of turkey for December! Tobi, run go buy token before dem block am!"
     },
     {
       "timing": "8-12s",
-      "speaker": "Brother Chidi",
-      "dialogue": "Ah, this bag heavy o. Na 'transport fare' I go take one cup from inside.",
-      "caption_text": "Transport fare? 🚌",
-      "sfx": "Rice pouring into plastic cup",
-      "image_keyword": "Chidi on stairs, scooping rice from torn bag into cup",
-      "text": "Ah, this bag heavy o. Na 'transport fare' I go take one cup from inside."
+      "speaker": "Baba Tobi",
+      "dialogue": "Which kine announcement be this? I don buy token three times this month! Na scam?",
+      "caption_text": "BABA TOBI SKEPTICAL BUT SHAKEN",
+      "sfx": "Metal gate clanging open",
+      "image_keyword": "man in singlet scratching head under corridor light",
+      "text": "Which kine announcement be this? I don buy token three times this month! Na scam?"
     },
     {
       "timing": "12-16s",
-      "speaker": "Mama Tobi",
-      "dialogue": "Chidi! You don open the bag? Na loading fee be that?",
-      "caption_text": "Loading fee 📦",
-      "sfx": "Veranda gate creaks",
-      "image_keyword": "Mama Tobi hands on hips, watching Chidi descend",
-      "text": "Chidi! You don open the bag? Na loading fee be that?"
+      "speaker": "Broda Chinedu",
+      "dialogue": "No be scam o! Na for 'Ikeja Electric Official Updates' group. Voice note even get background office noise — keyboard, AC hum. Sound legit.",
+      "caption_text": "CHINEDU VOUCHES FOR VOICE NOTE",
+      "sfx": "Phone scrolling clicks",
+      "image_keyword": "young guy holding phone up as evidence",
+      "text": "No be scam o! Na for 'Ikeja Electric Official Updates' group. Voice note even get background office noise — keyboard, AC hum. Sound legit."
     },
     {
       "timing": "16-20s",
-      "speaker": "Brother Chidi",
-      "dialogue": "Aunty, staircase tax separate. My knee dey pain me for this third floor.",
-      "caption_text": "Staircase tax 🦵",
-      "sfx": "Knee crack sound effect",
-      "image_keyword": "Chidi rubbing knee, holding second cup of rice",
-      "text": "Aunty, staircase tax separate. My knee dey pain me for this third floor."
+      "speaker": "Alhaji Musa",
+      "dialogue": "Wallahi, if dem disconnect my cold room, 300 cartons fish go spoil. I go carry generator go roof top, hide am for water tank!",
+      "caption_text": "ALHAJI MUSA PLANS GENERATOR HEIST",
+      "sfx": "Heavy footsteps, metal clank",
+      "image_keyword": "large man calculating on fingers, looking at roof",
+      "text": "Wallahi, if dem disconnect my cold room, 300 cartons fish go spoil. I go carry generator go roof top, hide am for water tank!"
     },
     {
       "timing": "20-24s",
-      "speaker": "Mama Tobi",
-      "dialogue": "Wait, the rice don reduce like this? You say evaporation?",
-      "caption_text": "Evaporation? 🌡️",
-      "sfx": "Wind whoosh",
-      "image_keyword": "Mama Tobi peering into half-empty bag, confused",
-      "text": "Wait, the rice don reduce like this? You say evaporation?"
+      "speaker": "Sister Funke",
+      "dialogue": "My final year project dey laptop, battery 2%! Make I rush go charge for Mama Put shop before light go.",
+      "caption_text": "STUDENT DESPERATE FOR POWER",
+      "sfx": "Bag zipper, running footsteps",
+      "image_keyword": "female student clutching laptop bag sprinting",
+      "text": "My final year project dey laptop, battery 2%! Make I rush go charge for Mama Put shop before light go."
     },
     {
       "timing": "24-28s",
-      "speaker": "Brother Chidi",
-      "dialogue": "Hot sun, steep stairs — evaporation real. But I fit help you recharge phone, save you wahala.",
-      "caption_text": "Helpful pivot 📱",
-      "sfx": "Phone notification ping",
-      "image_keyword": "Chidi holding out hand for phone, sly grin",
-      "text": "Hot sun, steep stairs — evaporation real. But I fit help you recharge phone, save you wahala."
+      "speaker": "Baba Tobi",
+      "dialogue": "Wait, make I check the group... 'Forwarded many times.' No official letterhead. Chinedu, you sure?",
+      "caption_text": "DOUBT CREEPING IN",
+      "sfx": "Phone tap sounds",
+      "image_keyword": "man squinting at phone screen",
+      "text": "Wait, make I check the group... 'Forwarded many times.' No official letterhead. Chinedu, you sure?"
     },
     {
       "timing": "28-32s",
-      "speaker": "Mama Tobi",
-      "dialogue": "Hmm… okay o. Two thousand naira card dey my purse.",
-      "caption_text": "₦2,000 card 💳",
-      "sfx": "Purse zipper",
-      "image_keyword": "Mama Tobi handing recharge card to Chidi",
-      "text": "Hmm… okay o. Two thousand naira card dey my purse."
+      "speaker": "Broda Chinedu",
+      "dialogue": "Bros, na the linesman Emma wey dey our street send am! He talk say 'upgrade fee' na 15k per meter, cash to his hand.",
+      "caption_text": "LINESMAN EMMA NAME DROPPED",
+      "sfx": "Murmurs from crowd",
+      "image_keyword": "group leaning in, suspicious faces",
+      "text": "Bros, na the linesman Emma wey dey our street send am! He talk say 'upgrade fee' na 15k per meter, cash to his hand."
     },
     {
       "timing": "32-36s",
-      "speaker": "Brother Chidi",
-      "dialogue": "Network charge dey o. Five hundred naira enter my pocket for 'signal boosting'.",
-      "caption_text": "Signal boosting 📶",
-      "sfx": "Cash rustle",
-      "image_keyword": "Chidi pocketing ₦500 note, typing on phone",
-      "text": "Network charge dey o. Five hundred naira enter my pocket for 'signal boosting'."
+      "speaker": "Mama Tobi",
+      "dialogue": "Emma?! The one wey collect 5k last month to 'fix phase' and my microwave blow? That one na criminal!",
+      "caption_text": "EMMA'S REPUTATION PRECEDES HIM",
+      "sfx": "Laughter mixed with anger",
+      "image_keyword": "woman pointing finger, neighbors nodding",
+      "text": "Emma?! The one wey collect 5k last month to 'fix phase' and my microwave blow? That one na criminal!"
     },
     {
       "timing": "36-40s",
-      "speaker": "Mama Tobi",
-      "dialogue": "Chidi! My generator no gree start since morning. You fit check am?",
-      "caption_text": "Gen wahala ⚡",
-      "sfx": "Generator sputter, fail",
-      "image_keyword": "Mama Tobi pointing to generator corner",
-      "text": "Chidi! My generator no gree start since morning. You fit check am?"
+      "speaker": "Landlord",
+      "dialogue": "Everybody shut up! If NEPA disconnect this compound, na me dem go hold. Who see Emma? Make e come explain!",
+      "caption_text": "LANDLORD TAKES CONTROL",
+      "sfx": "Heavy door slam, silence falls",
+      "image_keyword": "older man in agbada stepping out, arms folded",
+      "text": "Everybody shut up! If NEPA disconnect this compound, na me dem go hold. Who see Emma? Make e come explain!"
     },
     {
       "timing": "40-44s",
-      "speaker": "Brother Chidi",
-      "dialogue": "Fuel surcharge apply. One litre from your jerrycan go solve am.",
-      "caption_text": "Fuel surcharge ⛽",
-      "sfx": "Jerrycan glug",
-      "image_keyword": "Chidi pouring fuel from Mama Tobi's jerrycan into generator",
-      "text": "Fuel surcharge apply. One litre from your jerrycan go solve am."
+      "speaker": "NEPA Linesman (Emma)",
+      "dialogue": "Chairman, na joke na! Boys for office record am for WhatsApp to scare people make dem pay upgrade sharp-sharp. I no know e go reach here.",
+      "caption_text": "EMMA CONFESSES: PRANK GONE WRONG",
+      "sfx": "Nervous chuckle, crowd gasps",
+      "image_keyword": "linesman in reflective vest scratching neck, guilty grin",
+      "text": "Chairman, na joke na! Boys for office record am for WhatsApp to scare people make dem pay upgrade sharp-sharp. I no know e go reach here."
     },
     {
       "timing": "44-48s",
-      "speaker": "Mama Tobi",
-      "dialogue": "My son call from Canada! Chidi, help me pick am, my hand dey shake.",
-      "caption_text": "Canada call 🇨🇦",
-      "sfx": "Phone ringing — international tone",
-      "image_keyword": "Mama Tobi thrusting phone at Chidi, anxious",
-      "text": "My son call from Canada! Chidi, help me pick am, my hand dey shake."
+      "speaker": "Alhaji Musa",
+      "dialogue": "So my fish never dey danger? And you want make I pay 15k for 'upgrade' wey no exist? Emma, you dey mad!",
+      "caption_text": "RESIDENTS REALIZE THE PLAY",
+      "sfx": "Crowd surging forward",
+      "image_keyword": "large man advancing, others behind him",
+      "text": "So my fish never dey danger? And you want make I pay 15k for 'upgrade' wey no exist? Emma, you dey mad!"
     },
     {
       "timing": "48-52s",
-      "speaker": "Brother Chidi",
-      "dialogue": "International connection fee. Your last suya piece don settle am.",
-      "caption_text": "Suya tax 🍢",
-      "sfx": "Crunch bite",
-      "image_keyword": "Chidi eating suya wrapper, phone at ear",
-      "text": "International connection fee. Your last suya piece don settle am."
+      "speaker": "IKEDC Supervisor",
+      "dialogue": "Emma! You dey use IKEDC name do content creation? Your appointment letter don expire since June. Follow me go office.",
+      "caption_text": "REAL AUTHORITY ARRIVES",
+      "sfx": "Official car door, radio static",
+      "image_keyword": "supervisor in branded IKEDC polo, ID card visible",
+      "text": "Emma! You dey use IKEDC name do content creation? Your appointment letter don expire since June. Follow me go office."
     },
     {
       "timing": "52-56s",
-      "speaker": "Mama Tobi",
-      "dialogue": "Chidi, you don collect rice, airtime, fuel, suya — all for 'help'?",
-      "caption_text": "The realization 😳",
-      "sfx": "Dramatic pause",
-      "image_keyword": "Mama Tobi wide-eyed, Chidi wiping suya oil on shorts",
-      "text": "Chidi, you don collect rice, airtime, fuel, suya — all for 'help'?"
+      "speaker": "Landlord",
+      "dialogue": "Oga Supervisor, wait! This one don collect 15k from six tenants for 'Smart Meter upgrade.' The money dey his pocket!",
+      "caption_text": "LANDLORD SELLS OUT EMMA",
+      "sfx": "Handcuff click, crowd cheers",
+      "image_keyword": "supervisor taking Emma's statement, tenants watching",
+      "text": "Oga Supervisor, wait! This one don collect 15k from six tenants for 'Smart Meter upgrade.' The money dey his pocket!"
     },
     {
       "timing": "56-60s",
-      "speaker": "Brother Chidi",
-      "dialogue": "Aunty Tobi, na Lagos we dey! Help no be free. *both burst out laughing*",
-      "caption_text": "Na Lagos we dey! 😂😂",
-      "sfx": "Laughter track + viral meme sound",
-      "image_keyword": "Both laughing hard, Chidi slapping Mama Tobi's shoulder",
-      "text": "Aunty Tobi, na Lagos we dey! Help no be free. *both burst out laughing*"
+      "speaker": "Broda Chinedu",
+      "dialogue": "Una see? Na so Lagos be. Today na Emma, tomorrow na another person. But this dance? Na for the algorithm!",
+      "caption_text": "CHINEDU DANCES WHILE EMMA DRAGGED AWAY",
+      "sfx": "Viral TikTok beat kicks in, fading shouts",
+      "image_keyword": "young guy doing focus dance, linesman dragged in background",
+      "text": "Una see? Na so Lagos be. Today na Emma, tomorrow na another person. But this dance? Na for the algorithm!"
     }
   ],
-  "caption": "When 'help' comes with hidden taxes 😂 Compound life no get part two. Tag your own Brother Chidi!",
+  "caption": "When WhatsApp voice note carry NEPA matter enter compound group 😭 Lagos no dey carry last. Smart Meter upgrade? My meter still analogue since 2012! 🤷🏾‍♂️",
   "hashtags": [
+    "#LagosWahala",
+    "#NEPAStories",
+    "#SmartMeterScam",
+    "#CompoundLife",
     "#NaijaComedy",
-    "#LagosLife",
-    "#CompoundWahala",
-    "#PidginSkits",
-    "#NigerianHumor"
+    "#WhatsAppUniversity"
   ]
 }
