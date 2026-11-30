@@ -1,4 +1,4 @@
-# Nigerian Comedy Skit Trend Brief - 2026-11-23
+# Nigerian Comedy Skit Trend Brief - 2026-11-30
 
 ## Observed Signals (Public Sources)
 - Google Trends NG shows search interest for "nigerian comedy skit trend", "naija tiktok comedy", "lagos comedy skit", "african short form comedy", "nigerian tiktok sounds comedy" — all at baseline/low recent averages; peak interest for "naija tiktok comedy" hit 100 at some point in the window.
@@ -12,8 +12,8 @@
 4. Meme outro with chase/dance may encourage duet/stitch engagement — unmeasured.
 
 ## Creative Direction for This Skit
-- Format A: shocking public announcement → mass panic → absurd excuses → punchline confrontation → authority-figure twist → meme outro.
-- Setting: Lagos compound corridor, early evening (NEPA just restored light).
+- Format B: quiet domestic two-character setup → empathetic escalation → one dark ironic twist landing on a single greed punchline → laughing meme outro.
+- Setting: Lagos "face-me-I-face-you" room, late evening (generator humming).
 - Language: Natural Lagos Pidgin with code-switching.
 - No invented virality claims, no copied creators, no unlicensed music references.
 - 15 scenes × 4 seconds = 60 seconds.

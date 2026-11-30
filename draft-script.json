@@ -1,163 +1,171 @@
 {
-  "title": "Smart Meter Scare",
-  "format": "A",
+  "title": "The Blessing Wey No Bless",
+  "format": "B",
   "duration_seconds": 60,
-  "hook": "Urgent WhatsApp voice note blasts: \"Ikeja Electric don announce — any meter wey no upgrade to Smart Meter by Friday, dem go disconnect am! No token go enter again!\"",
+  "hook": "Two broke flatmates find a \"forgotten\" Ghana-must-go bag stuffed with cash — their conscience battle lasts exactly 60 seconds.",
   "characters": [
-    "Voice Note (VN)",
-    "Mama Tobi",
-    "Baba Tobi",
-    "Broda Chinedu",
-    "Alhaji Musa",
-    "Sister Funke",
-    "Landlord (Baba Compound)",
-    "NEPA Linesman (Emma)",
-    "IKEDC Supervisor"
+    "Chidi",
+    "Sola"
   ],
   "scenes": [
     {
+      "scene": 1,
       "timing": "0-4s",
-      "speaker": "Voice Note",
-      "dialogue": "Urgent! Ikeja Electric don announce — any meter wey no upgrade to Smart Meter by Friday, dem go disconnect am! No token go enter again! Forward to all groups!",
-      "caption_text": "URGENT: SMART METER DEADLINE FRIDAY",
-      "sfx": "WhatsApp voice note ping + urgent background noise",
-      "image_keyword": "phone screen playing voice note in dark corridor",
-      "text": "Urgent! Ikeja Electric don announce — any meter wey no upgrade to Smart Meter by Friday, dem go disconnect am! No token go enter again! Forward to all groups!"
+      "speaker": "Chidi",
+      "dialogue": "Bros, this garri no go swallow itself o. Pass the groundnut.",
+      "caption_text": "Late night garri struggle",
+      "sfx": "Generator hum + spoon clinking",
+      "image_keyword": "two young men in dimly lit Lagos room eating garri from shared bowl",
+      "text": "Bros, this garri no go swallow itself o. Pass the groundnut."
     },
     {
+      "scene": 2,
       "timing": "4-8s",
-      "speaker": "Mama Tobi",
-      "dialogue": "Eh?! My freezer full of turkey for December! Tobi, run go buy token before dem block am!",
-      "caption_text": "MAMA TOBI PANICS OVER TURKEY",
-      "sfx": "Slippers slapping concrete, distant generator cough",
-      "image_keyword": "woman in wrapper rushing out of doorway",
-      "text": "Eh?! My freezer full of turkey for December! Tobi, run go buy token before dem block am!"
+      "speaker": "Sola",
+      "dialogue": "Groundnut don finish since morning. Na only sugar remain.",
+      "caption_text": "Broke reality check",
+      "sfx": "Plastic bag rustle",
+      "image_keyword": "Sola shaking empty groundnut bottle",
+      "text": "Groundnut don finish since morning. Na only sugar remain."
     },
     {
+      "scene": 3,
       "timing": "8-12s",
-      "speaker": "Baba Tobi",
-      "dialogue": "Which kine announcement be this? I don buy token three times this month! Na scam?",
-      "caption_text": "BABA TOBI SKEPTICAL BUT SHAKEN",
-      "sfx": "Metal gate clanging open",
-      "image_keyword": "man in singlet scratching head under corridor light",
-      "text": "Which kine announcement be this? I don buy token three times this month! Na scam?"
+      "speaker": "Chidi",
+      "dialogue": "Wait... wetin dey under your bed since? That Ghana-must-go no dey there yesterday.",
+      "caption_text": "Suspicious bag appears",
+      "sfx": "Floor creak",
+      "image_keyword": "Chidi pointing at large checkered bag under bunk bed",
+      "text": "Wait... wetin dey under your bed since? That Ghana-must-go no dey there yesterday."
     },
     {
+      "scene": 4,
       "timing": "12-16s",
-      "speaker": "Broda Chinedu",
-      "dialogue": "No be scam o! Na for 'Ikeja Electric Official Updates' group. Voice note even get background office noise — keyboard, AC hum. Sound legit.",
-      "caption_text": "CHINEDU VOUCHES FOR VOICE NOTE",
-      "sfx": "Phone scrolling clicks",
-      "image_keyword": "young guy holding phone up as evidence",
-      "text": "No be scam o! Na for 'Ikeja Electric Official Updates' group. Voice note even get background office noise — keyboard, AC hum. Sound legit."
+      "speaker": "Sola",
+      "dialogue": "Ah! Na the previous tenant bag. Landlord talk say make we throw am.",
+      "caption_text": "Forgotten tenant property",
+      "sfx": "Zipper scratch",
+      "image_keyword": "Sola unzipping bag slowly",
+      "text": "Ah! Na the previous tenant bag. Landlord talk say make we throw am."
     },
     {
+      "scene": 5,
       "timing": "16-20s",
-      "speaker": "Alhaji Musa",
-      "dialogue": "Wallahi, if dem disconnect my cold room, 300 cartons fish go spoil. I go carry generator go roof top, hide am for water tank!",
-      "caption_text": "ALHAJI MUSA PLANS GENERATOR HEIST",
-      "sfx": "Heavy footsteps, metal clank",
-      "image_keyword": "large man calculating on fingers, looking at roof",
-      "text": "Wallahi, if dem disconnect my cold room, 300 cartons fish go spoil. I go carry generator go roof top, hide am for water tank!"
+      "speaker": "Chidi",
+      "dialogue": "Jesus! Sola... na money. Plenty plenty money. Dollars sef dey inside.",
+      "caption_text": "Life-changing discovery",
+      "sfx": "Sharp intake of breath",
+      "image_keyword": "Chidi's eyes wide staring at bundles of cash",
+      "text": "Jesus! Sola... na money. Plenty plenty money. Dollars sef dey inside."
     },
     {
+      "scene": 6,
       "timing": "20-24s",
-      "speaker": "Sister Funke",
-      "dialogue": "My final year project dey laptop, battery 2%! Make I rush go charge for Mama Put shop before light go.",
-      "caption_text": "STUDENT DESPERATE FOR POWER",
-      "sfx": "Bag zipper, running footsteps",
-      "image_keyword": "female student clutching laptop bag sprinting",
-      "text": "My final year project dey laptop, battery 2%! Make I rush go charge for Mama Put shop before light go."
+      "speaker": "Sola",
+      "dialogue": "Chidi... this person fit be dying for hospital. Or school fees. Or rent.",
+      "caption_text": "Empathy kicks in",
+      "sfx": "Distant ambulance siren",
+      "image_keyword": "Sola holding cash but looking troubled",
+      "text": "Chidi... this person fit be dying for hospital. Or school fees. Or rent."
     },
     {
+      "scene": 7,
       "timing": "24-28s",
-      "speaker": "Baba Tobi",
-      "dialogue": "Wait, make I check the group... 'Forwarded many times.' No official letterhead. Chinedu, you sure?",
-      "caption_text": "DOUBT CREEPING IN",
-      "sfx": "Phone tap sounds",
-      "image_keyword": "man squinting at phone screen",
-      "text": "Wait, make I check the group... 'Forwarded many times.' No official letterhead. Chinedu, you sure?"
+      "speaker": "Chidi",
+      "dialogue": "You dey reason? Imagine the mama wey carry this money trek from village come Lagos.",
+      "caption_text": "Imagining owner's struggle",
+      "sfx": "Soft piano melancholy",
+      "image_keyword": "Chidi staring at ceiling, visualizing",
+      "text": "You dey reason? Imagine the mama wey carry this money trek from village come Lagos."
     },
     {
+      "scene": 8,
       "timing": "28-32s",
-      "speaker": "Broda Chinedu",
-      "dialogue": "Bros, na the linesman Emma wey dey our street send am! He talk say 'upgrade fee' na 15k per meter, cash to his hand.",
-      "caption_text": "LINESMAN EMMA NAME DROPPED",
-      "sfx": "Murmurs from crowd",
-      "image_keyword": "group leaning in, suspicious faces",
-      "text": "Bros, na the linesman Emma wey dey our street send am! He talk say 'upgrade fee' na 15k per meter, cash to his hand."
+      "speaker": "Sola",
+      "dialogue": "Or the papa wey sell him kidney buy this bag. We no fit keep am. Na blood money.",
+      "caption_text": "Moral high ground secured",
+      "sfx": "Generator coughs",
+      "image_keyword": "Both nodding seriously, hands on chest",
+      "text": "Or the papa wey sell him kidney buy this bag. We no fit keep am. Na blood money."
     },
     {
+      "scene": 9,
       "timing": "32-36s",
-      "speaker": "Mama Tobi",
-      "dialogue": "Emma?! The one wey collect 5k last month to 'fix phase' and my microwave blow? That one na criminal!",
-      "caption_text": "EMMA'S REPUTATION PRECEDES HIM",
-      "sfx": "Laughter mixed with anger",
-      "image_keyword": "woman pointing finger, neighbors nodding",
-      "text": "Emma?! The one wey collect 5k last month to 'fix phase' and my microwave blow? That one na criminal!"
+      "speaker": "Chidi",
+      "dialogue": "Tomorrow morning, we go landlord office. Return am. We good boys.",
+      "caption_text": "Virtue signaling complete",
+      "sfx": "Fist bump",
+      "image_keyword": "Chidi and Sola fist bumping solemnly",
+      "text": "Tomorrow morning, we go landlord office. Return am. We good boys."
     },
     {
+      "scene": 10,
       "timing": "36-40s",
-      "speaker": "Landlord",
-      "dialogue": "Everybody shut up! If NEPA disconnect this compound, na me dem go hold. Who see Emma? Make e come explain!",
-      "caption_text": "LANDLORD TAKES CONTROL",
-      "sfx": "Heavy door slam, silence falls",
-      "image_keyword": "older man in agbada stepping out, arms folded",
-      "text": "Everybody shut up! If NEPA disconnect this compound, na me dem go hold. Who see Emma? Make e come explain!"
+      "speaker": "Sola",
+      "dialogue": "I go lock door first. Make nobody see us with am. Chidi, you dey hungry? I go buy gala.",
+      "caption_text": "One steps out",
+      "sfx": "Door lock click",
+      "image_keyword": "Sola locking door, Chidi alone with bag",
+      "text": "I go lock door first. Make nobody see us with am. Chidi, you dey hungry? I go buy gala."
     },
     {
+      "scene": 11,
       "timing": "40-44s",
-      "speaker": "NEPA Linesman (Emma)",
-      "dialogue": "Chairman, na joke na! Boys for office record am for WhatsApp to scare people make dem pay upgrade sharp-sharp. I no know e go reach here.",
-      "caption_text": "EMMA CONFESSES: PRANK GONE WRONG",
-      "sfx": "Nervous chuckle, crowd gasps",
-      "image_keyword": "linesman in reflective vest scratching neck, guilty grin",
-      "text": "Chairman, na joke na! Boys for office record am for WhatsApp to scare people make dem pay upgrade sharp-sharp. I no know e go reach here."
+      "speaker": "Chidi",
+      "dialogue": "*whispers* Gala? Bros, I don buy land for Ikorodu. Deed dey my bag.",
+      "caption_text": "Dark irony reveals",
+      "sfx": "Paper crinkle",
+      "image_keyword": "Chidi pulling land documents from his own pocket",
+      "text": "*whispers* Gala? Bros, I don buy land for Ikorodu. Deed dey my bag."
     },
     {
+      "scene": 12,
       "timing": "44-48s",
-      "speaker": "Alhaji Musa",
-      "dialogue": "So my fish never dey danger? And you want make I pay 15k for 'upgrade' wey no exist? Emma, you dey mad!",
-      "caption_text": "RESIDENTS REALIZE THE PLAY",
-      "sfx": "Crowd surging forward",
-      "image_keyword": "large man advancing, others behind him",
-      "text": "So my fish never dey danger? And you want make I pay 15k for 'upgrade' wey no exist? Emma, you dey mad!"
+      "speaker": "Sola",
+      "dialogue": "*returns* Chidi... why the bag light? And why you dey smile like goat wey chop yam?",
+      "caption_text": "Confrontation",
+      "sfx": "Door creak open",
+      "image_keyword": "Sola re-entering, bag visibly flat",
+      "text": "*returns* Chidi... why the bag light? And why you dey smile like goat wey chop yam?"
     },
     {
+      "scene": 13,
       "timing": "48-52s",
-      "speaker": "IKEDC Supervisor",
-      "dialogue": "Emma! You dey use IKEDC name do content creation? Your appointment letter don expire since June. Follow me go office.",
-      "caption_text": "REAL AUTHORITY ARRIVES",
-      "sfx": "Official car door, radio static",
-      "image_keyword": "supervisor in branded IKEDC polo, ID card visible",
-      "text": "Emma! You dey use IKEDC name do content creation? Your appointment letter don expire since June. Follow me go office."
+      "speaker": "Chidi",
+      "dialogue": "Sola... check your pocket. The gala money you \"borrow\" from the bag yesterday.",
+      "caption_text": "Greed punchline lands",
+      "sfx": "Coin drop",
+      "image_keyword": "Sola checking pocket, finding crumpled naira notes",
+      "text": "Sola... check your pocket. The gala money you \"borrow\" from the bag yesterday."
     },
     {
+      "scene": 14,
       "timing": "52-56s",
-      "speaker": "Landlord",
-      "dialogue": "Oga Supervisor, wait! This one don collect 15k from six tenants for 'Smart Meter upgrade.' The money dey his pocket!",
-      "caption_text": "LANDLORD SELLS OUT EMMA",
-      "sfx": "Handcuff click, crowd cheers",
-      "image_keyword": "supervisor taking Emma's statement, tenants watching",
-      "text": "Oga Supervisor, wait! This one don collect 15k from six tenants for 'Smart Meter upgrade.' The money dey his pocket!"
+      "speaker": "Sola",
+      "dialogue": "Wait... you mean WE don chop the person money together? *both burst laughter*",
+      "caption_text": "Shared guilt = comedy",
+      "sfx": "Loud synchronized laughter",
+      "image_keyword": "Both laughing hysterically, holding stomachs",
+      "text": "Wait... you mean WE don chop the person money together? *both burst laughter*"
     },
     {
+      "scene": 15,
       "timing": "56-60s",
-      "speaker": "Broda Chinedu",
-      "dialogue": "Una see? Na so Lagos be. Today na Emma, tomorrow na another person. But this dance? Na for the algorithm!",
-      "caption_text": "CHINEDU DANCES WHILE EMMA DRAGGED AWAY",
-      "sfx": "Viral TikTok beat kicks in, fading shouts",
-      "image_keyword": "young guy doing focus dance, linesman dragged in background",
-      "text": "Una see? Na so Lagos be. Today na Emma, tomorrow na another person. But this dance? Na for the algorithm!"
+      "speaker": "Chidi",
+      "dialogue": "Landlord go hear am for dream. Abi we go tell am say \"blessing locate us\"?",
+      "caption_text": "Meme outro: \"Blessing locate us\"",
+      "sfx": "Generator dies + silence",
+      "image_keyword": "Freeze frame on both grinning, text overlay: BLESSING LOCATE US",
+      "text": "Landlord go hear am for dream. Abi we go tell am say \"blessing locate us\"?"
     }
   ],
-  "caption": "When WhatsApp voice note carry NEPA matter enter compound group 😭 Lagos no dey carry last. Smart Meter upgrade? My meter still analogue since 2012! 🤷🏾‍♂️",
+  "caption": "When conscience and poverty fight, poverty wins by knockout 🥊😂 Two flatmates, one \"lost\" bag, zero shame. Lagos no dey carry last.",
   "hashtags": [
-    "#LagosWahala",
-    "#NEPAStories",
-    "#SmartMeterScam",
-    "#CompoundLife",
     "#NaijaComedy",
-    "#WhatsAppUniversity"
+    "#LagosLife",
+    "#FaceMeIFaceYou",
+    "#BlessingLocateUs",
+    "#GarriDiaries",
+    "#NigerianSkit"
   ]
 }
