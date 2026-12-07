@@ -1,171 +1,176 @@
 {
-  "title": "The Blessing Wey No Bless",
-  "format": "B",
+  "title": "Generator Ban Panic",
+  "format": "A",
   "duration_seconds": 60,
-  "hook": "Two broke flatmates find a \"forgotten\" Ghana-must-go bag stuffed with cash — their conscience battle lasts exactly 60 seconds.",
+  "hook": "Town crier with megaphone announces Lagos State has banned generator fumes effective immediately",
   "characters": [
-    "Chidi",
-    "Sola"
+    "Town Crier (Area Boy)",
+    "Mama Ngozi (Provision Seller)",
+    "Baba Tunde (Mechanic)",
+    "Aunty Bisi (Tailor)",
+    "Student (Corper)",
+    "Landlord (Chief)",
+    "Nephew (Content Creator)"
   ],
   "scenes": [
     {
       "scene": 1,
       "timing": "0-4s",
-      "speaker": "Chidi",
-      "dialogue": "Bros, this garri no go swallow itself o. Pass the groundnut.",
-      "caption_text": "Late night garri struggle",
-      "sfx": "Generator hum + spoon clinking",
-      "image_keyword": "two young men in dimly lit Lagos room eating garri from shared bowl",
-      "text": "Bros, this garri no go swallow itself o. Pass the groundnut."
+      "speaker": "Town Crier",
+      "dialogue": "Hear hear! Lagos State Government don ban generator fumes effective now! Any compound wey dey smoke go pay 500k fine!",
+      "caption_text": "LAGOS BANS GENERATOR FUMES 😱",
+      "sfx": "Megaphone feedback screech + compound generator coughing",
+      "image_keyword": "Lagos compound morning, area boy with megaphone on plastic chair, tenants peeking from doors",
+      "text": "Hear hear! Lagos State Government don ban generator fumes effective now! Any compound wey dey smoke go pay 500k fine!"
     },
     {
       "scene": 2,
       "timing": "4-8s",
-      "speaker": "Sola",
-      "dialogue": "Groundnut don finish since morning. Na only sugar remain.",
-      "caption_text": "Broke reality check",
-      "sfx": "Plastic bag rustle",
-      "image_keyword": "Sola shaking empty groundnut bottle",
-      "text": "Groundnut don finish since morning. Na only sugar remain."
+      "speaker": "Mama Ngozi",
+      "dialogue": "Eh? Ban wetin? My freezer full of frozen chicken go spoil! I no fit buy ice block every day!",
+      "caption_text": "MAMA NGOZI: FREEZER PANIC",
+      "sfx": "Freezer door slam + generator sputtering louder",
+      "image_keyword": "Woman in wrapper holding frozen chicken pack, staring at smoking generator",
+      "text": "Eh? Ban wetin? My freezer full of frozen chicken go spoil! I no fit buy ice block every day!"
     },
     {
       "scene": 3,
       "timing": "8-12s",
-      "speaker": "Chidi",
-      "dialogue": "Wait... wetin dey under your bed since? That Ghana-must-go no dey there yesterday.",
-      "caption_text": "Suspicious bag appears",
-      "sfx": "Floor creak",
-      "image_keyword": "Chidi pointing at large checkered bag under bunk bed",
-      "text": "Wait... wetin dey under your bed since? That Ghana-must-go no dey there yesterday."
+      "speaker": "Baba Tunde",
+      "dialogue": "Oga, na lie! My welding machine no fit run on NEPA. If I stop work, how I go pay the fine?",
+      "caption_text": "BABA TUNDE: WELDING EXCUSE",
+      "sfx": "Welding sparks attempt + fail buzz + neighbor shouting",
+      "image_keyword": "Mechanic in greasy vest holding welding goggles, generator coughing behind him",
+      "text": "Oga, na lie! My welding machine no fit run on NEPA. If I stop work, how I go pay the fine?"
     },
     {
       "scene": 4,
       "timing": "12-16s",
-      "speaker": "Sola",
-      "dialogue": "Ah! Na the previous tenant bag. Landlord talk say make we throw am.",
-      "caption_text": "Forgotten tenant property",
-      "sfx": "Zipper scratch",
-      "image_keyword": "Sola unzipping bag slowly",
-      "text": "Ah! Na the previous tenant bag. Landlord talk say make we throw am."
+      "speaker": "Aunty Bisi",
+      "dialogue": "Ah! My sewing machine motor go burn for NEPA voltage. Government wan kill small business?",
+      "caption_text": "AUNTY BISI: VOLTAGE EXCUSE",
+      "sfx": "Sewing machine whirring down + generator backfire",
+      "image_keyword": "Tailor woman at sewing machine, fabric half-stitched, looking at flickering bulb",
+      "text": "Ah! My sewing machine motor go burn for NEPA voltage. Government wan kill small business?"
     },
     {
       "scene": 5,
       "timing": "16-20s",
-      "speaker": "Chidi",
-      "dialogue": "Jesus! Sola... na money. Plenty plenty money. Dollars sef dey inside.",
-      "caption_text": "Life-changing discovery",
-      "sfx": "Sharp intake of breath",
-      "image_keyword": "Chidi's eyes wide staring at bundles of cash",
-      "text": "Jesus! Sola... na money. Plenty plenty money. Dollars sef dey inside."
+      "speaker": "Student",
+      "dialogue": "Sir, my laptop dey charge, my phone 2%, assignment due 8am. You wan make I fail?",
+      "caption_text": "CORPER: ASSIGNMENT EXCUSE",
+      "sfx": "Laptop low battery beep + phone notification + generator choke",
+      "image_keyword": "NYSC corper kneeling by extension box, laptop and phone charging, desperate face",
+      "text": "Sir, my laptop dey charge, my phone 2%, assignment due 8am. You wan make I fail?"
     },
     {
       "scene": 6,
       "timing": "20-24s",
-      "speaker": "Sola",
-      "dialogue": "Chidi... this person fit be dying for hospital. Or school fees. Or rent.",
-      "caption_text": "Empathy kicks in",
-      "sfx": "Distant ambulance siren",
-      "image_keyword": "Sola holding cash but looking troubled",
-      "text": "Chidi... this person fit be dying for hospital. Or school fees. Or rent."
+      "speaker": "Mama Ngozi",
+      "dialogue": "Town Crier, abeg tell dem say I get asthma, the fume na my inhaler!",
+      "caption_text": "MAMA NGOZI: ASTHMA LIE",
+      "sfx": "Dramatic cough + inhaler puff sound + neighbors laughing",
+      "image_keyword": "Woman fake-coughing dramatically, holding inhaler like microphone",
+      "text": "Town Crier, abeg tell dem say I get asthma, the fume na my inhaler!"
     },
     {
       "scene": 7,
       "timing": "24-28s",
-      "speaker": "Chidi",
-      "dialogue": "You dey reason? Imagine the mama wey carry this money trek from village come Lagos.",
-      "caption_text": "Imagining owner's struggle",
-      "sfx": "Soft piano melancholy",
-      "image_keyword": "Chidi staring at ceiling, visualizing",
-      "text": "You dey reason? Imagine the mama wey carry this money trek from village come Lagos."
+      "speaker": "Baba Tunde",
+      "dialogue": "And me, my generator na hybrid, e dey run on water and prayer. Zero emission!",
+      "caption_text": "BABA TUNDE: HYBRID LIE",
+      "sfx": "Generator knocking violently + water splash sound",
+      "image_keyword": "Mechanic pouring sachet water into generator carburetor, neighbors watching",
+      "text": "And me, my generator na hybrid, e dey run on water and prayer. Zero emission!"
     },
     {
       "scene": 8,
       "timing": "28-32s",
-      "speaker": "Sola",
-      "dialogue": "Or the papa wey sell him kidney buy this bag. We no fit keep am. Na blood money.",
-      "caption_text": "Moral high ground secured",
-      "sfx": "Generator coughs",
-      "image_keyword": "Both nodding seriously, hands on chest",
-      "text": "Or the papa wey sell him kidney buy this bag. We no fit keep am. Na blood money."
+      "speaker": "Aunty Bisi",
+      "dialogue": "My own na solar generator, na cloud cover dey charge am. Today sun dey shine!",
+      "caption_text": "AUNTY BISI: SOLAR LIE",
+      "sfx": "Thunder rumble + generator sudden silence + rain drops",
+      "image_keyword": "Tailor pointing at tiny solar panel on rusted roof, heavy clouds gathering",
+      "text": "My own na solar generator, na cloud cover dey charge am. Today sun dey shine!"
     },
     {
       "scene": 9,
       "timing": "32-36s",
-      "speaker": "Chidi",
-      "dialogue": "Tomorrow morning, we go landlord office. Return am. We good boys.",
-      "caption_text": "Virtue signaling complete",
-      "sfx": "Fist bump",
-      "image_keyword": "Chidi and Sola fist bumping solemnly",
-      "text": "Tomorrow morning, we go landlord office. Return am. We good boys."
+      "speaker": "Student",
+      "dialogue": "Oga, I be environmental science student. This my research on carbon capture!",
+      "caption_text": "CORPER: RESEARCH LIE",
+      "sfx": "Notebook pages flipping + pen scribbling fast + generator roar",
+      "image_keyword": "Corper holding notebook upside down, scribbling furiously, generator smoking",
+      "text": "Oga, I be environmental science student. This my research on carbon capture!"
     },
     {
       "scene": 10,
       "timing": "36-40s",
-      "speaker": "Sola",
-      "dialogue": "I go lock door first. Make nobody see us with am. Chidi, you dey hungry? I go buy gala.",
-      "caption_text": "One steps out",
-      "sfx": "Door lock click",
-      "image_keyword": "Sola locking door, Chidi alone with bag",
-      "text": "I go lock door first. Make nobody see us with am. Chidi, you dey hungry? I go buy gala."
+      "speaker": "Town Crier",
+      "dialogue": "Shut up all of una! The law na law. I go start writing names. Mama Ngozi, you first!",
+      "caption_text": "TOWN CRIER: NAME TAKING",
+      "sfx": "Pen clicking + paper tear + compound goes quiet",
+      "image_keyword": "Area boy with clipboard and pen, tenants frozen in panic poses",
+      "text": "Shut up all of una! The law na law. I go start writing names. Mama Ngozi, you first!"
     },
     {
       "scene": 11,
       "timing": "40-44s",
-      "speaker": "Chidi",
-      "dialogue": "*whispers* Gala? Bros, I don buy land for Ikorodu. Deed dey my bag.",
-      "caption_text": "Dark irony reveals",
-      "sfx": "Paper crinkle",
-      "image_keyword": "Chidi pulling land documents from his own pocket",
-      "text": "*whispers* Gala? Bros, I don buy land for Ikorodu. Deed dey my bag."
+      "speaker": "Landlord",
+      "dialogue": "Wait! Who be this idiot wey dey disturb my tenants for my own compound?",
+      "caption_text": "LANDLORD ENTERS 💪",
+      "sfx": "Heavy footsteps + gate bang open + generator sudden silence",
+      "image_keyword": "Big man in agbada walking through compound gate, tenants part like Red Sea",
+      "text": "Wait! Who be this idiot wey dey disturb my tenants for my own compound?"
     },
     {
       "scene": 12,
       "timing": "44-48s",
-      "speaker": "Sola",
-      "dialogue": "*returns* Chidi... why the bag light? And why you dey smile like goat wey chop yam?",
-      "caption_text": "Confrontation",
-      "sfx": "Door creak open",
-      "image_keyword": "Sola re-entering, bag visibly flat",
-      "text": "*returns* Chidi... why the bag light? And why you dey smile like goat wey chop yam?"
+      "speaker": "Town Crier",
+      "dialogue": "Chief, na government order o. I just dey do my work. Fine na 500k per compound.",
+      "caption_text": "TOWN CRIER TRIES AUTHORITY",
+      "sfx": "Megaphone click off + nervous swallow",
+      "image_keyword": "Area boy shrinking, megaphone lowered, Landlord towering over him",
+      "text": "Chief, na government order o. I just dey do my work. Fine na 500k per compound."
     },
     {
       "scene": 13,
       "timing": "48-52s",
-      "speaker": "Chidi",
-      "dialogue": "Sola... check your pocket. The gala money you \"borrow\" from the bag yesterday.",
-      "caption_text": "Greed punchline lands",
-      "sfx": "Coin drop",
-      "image_keyword": "Sola checking pocket, finding crumpled naira notes",
-      "text": "Sola... check your pocket. The gala money you \"borrow\" from the bag yesterday."
+      "speaker": "Landlord",
+      "dialogue": "Government? Which government? You be my nephew Kelechi wey I send go buy fuel since 6am!",
+      "caption_text": "TWIST: NEPHEW PRANK 😭",
+      "sfx": "Dramatic reveal sting + tenants burst laughing",
+      "image_keyword": "Landlord pulling off Town Crier's cap, revealing young guy with phone tripod",
+      "text": "Government? Which government? You be my nephew Kelechi wey I send go buy fuel since 6am!"
     },
     {
       "scene": 14,
       "timing": "52-56s",
-      "speaker": "Sola",
-      "dialogue": "Wait... you mean WE don chop the person money together? *both burst laughter*",
-      "caption_text": "Shared guilt = comedy",
-      "sfx": "Loud synchronized laughter",
-      "image_keyword": "Both laughing hysterically, holding stomachs",
-      "text": "Wait... you mean WE don chop the person money together? *both burst laughter*"
+      "speaker": "Nephew",
+      "dialogue": "Uncle, na content! TikTok go blow! See the engagement already!",
+      "caption_text": "NEPHEW: CONTENT DEFENSE",
+      "sfx": "Phone notification sounds cascade + tenants clapping",
+      "image_keyword": "Young guy showing phone screen with fake analytics, Landlord side-eye",
+      "text": "Uncle, na content! TikTok go blow! See the engagement already!"
     },
     {
       "scene": 15,
       "timing": "56-60s",
-      "speaker": "Chidi",
-      "dialogue": "Landlord go hear am for dream. Abi we go tell am say \"blessing locate us\"?",
-      "caption_text": "Meme outro: \"Blessing locate us\"",
-      "sfx": "Generator dies + silence",
-      "image_keyword": "Freeze frame on both grinning, text overlay: BLESSING LOCATE US",
-      "text": "Landlord go hear am for dream. Abi we go tell am say \"blessing locate us\"?"
+      "speaker": "Landlord",
+      "dialogue": "Engagement? The fuel money you chop na engagement? Carry your tripod, follow me go buy fuel!",
+      "caption_text": "LANDLORD CHASES NEPHEW 🏃💨",
+      "sfx": "Slipper chase sounds + tenants dancing + generator starts smooth",
+      "image_keyword": "Landlord chasing nephew with slipper, tenants doing shaku shaku, generator purring",
+      "text": "Engagement? The fuel money you chop na engagement? Carry your tripod, follow me go buy fuel!"
     }
   ],
-  "caption": "When conscience and poverty fight, poverty wins by knockout 🥊😂 Two flatmates, one \"lost\" bag, zero shame. Lagos no dey carry last.",
+  "caption": "When your landlord catches you doing content instead of buying fuel 😭🏃💨 Lagos morning drama!",
   "hashtags": [
     "#NaijaComedy",
     "#LagosLife",
+    "#GeneratorWahala",
     "#FaceMeIFaceYou",
-    "#BlessingLocateUs",
-    "#GarriDiaries",
-    "#NigerianSkit"
+    "#NephewPrank",
+    "#LandlordWahala"
   ]
 }
