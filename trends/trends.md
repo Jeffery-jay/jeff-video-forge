@@ -1,22 +1,69 @@
-# Nigerian Comedy Skit Trend Brief - 2026-12-15
+# Weekly trend brief: Mama Ada Kitchen
 
-## Observed Signals (Public Sources)
-- Google Trends NG shows baseline/low search interest for "nigerian comedy skit trend", "naija tiktok comedy", "lagos comedy skit", "african short form comedy", "nigerian tiktok sounds comedy" — no recent spikes.
-- TikTok Creative Center public pages return JS shell (login wall); no usable trend list or sound data accessible.
-- No licensed sound, creator-specific metrics, or virality counts available from public endpoints.
+Research date: 2026-12-21
 
-## Hypotheses (Not Measured)
-1. Quiet domestic two-hander setups (Format B) may retain viewers through relatable empathy before a dark ironic twist — inferred from skit-topic seeds, not platform metrics.
-2. Greed punchlines landing on "Lagos hustle" irony may drive shares — conditional on authentic Pidgin delivery and non-graphic staging.
-3. Meme outro with synchronized laughter freeze-frame may encourage duet/stitch engagement — strategy guess, unmeasured.
-4. Generator-changeover hour and compound-kitchen settings remain evergreen Lagos signifiers — cultural observation, not quantified.
+## Source status
 
-## Creative Direction for This Skit
-- Format B: quiet domestic two-character setup, empathetic escalation, one dark ironic twist landing on a single greed punchline, laughing meme outro.
-- Setting: Lagos "face-me-I-face-you" compound kitchen corridor, early morning.
-- Language: Natural Lagos Pidgin with code-switching.
-- No invented virality claims, no copied creators, no unlicensed music references.
-- 15 scenes × 4 seconds = 60 seconds.
+- Google Trends: ok
+- TikTok Creative Center: best-effort public page fetch; page text may be a JS shell rather than a live trend list.
+- Topics: nigerian comedy skit trend, naija tiktok comedy, lagos comedy skit, african short form comedy, nigerian tiktok sounds comedy
 
----
-*All hypotheses explicitly labeled; no rankings, counts, or trending status invented.*
+## Signal notes
+
+Raw public-source response summary:
+```json
+{
+  "date": "2026-12-21",
+  "topics": [
+    "nigerian comedy skit trend",
+    "naija tiktok comedy",
+    "lagos comedy skit",
+    "african short form comedy",
+    "nigerian tiktok sounds comedy"
+  ],
+  "google_trends": {
+    "status": "ok",
+    "batches": [
+      {
+        "topics": [
+          "nigerian comedy skit trend",
+          "naija tiktok comedy",
+          "lagos comedy skit",
+          "african short form comedy",
+          "nigerian tiktok sounds comedy"
+        ],
+        "result": "No Google Trends interest data returned."
+      }
+    ]
+  },
+  "tiktok_creative_center": [
+    {
+      "url": "https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/en",
+      "status": "fetched",
+      "page_text_sample": "TikTok One Creative Suite Top Ads Trends Creative Tools Creative Studio Automation API Commercial Music Library Influencer marketing EN Log in -->"
+    },
+    {
+      "url": "https://ads.tiktok.com/business/creativecenter/inspiration/popular/music/pc/en",
+      "status": "fetched",
+      "page_text_sample": "TikTok One Creative Suite Top Ads Trends Creative Tools Creative Studio Automation API Commercial Music Library Influencer marketing EN Log in -->"
+    }
+  ]
+}
+```
+
+## Content strategies to test
+
+1. Open with a close food reveal or steam/sizzle visual in the first second, then name the craving. Source: Google Trends query set and TikTok Creative Center public inspiration pages; these fetches do not establish virality.
+2. Keep cuts brisk, with one clear cooking or plating action per scene. Source: strategy hypothesis from the queried food-reel topics, not a measured platform metric.
+3. Use a current-feeling, upbeat Afrobeats or amapiano-style sound only after checking that the track is available and licensed for the account. Source: topic seed `amapiano food video`; no specific track was verified.
+4. Build a simple transformation format: ingredients or pan, plated jollof, then a direct Lagos order invitation. Source: the Mama Ada Kitchen brief and topic seeds `jollof rice reel` and `lagos food vendor instagram`.
+
+These are testable creative hypotheses, not verified claims about current viral posts. Configure GEMINI_API_KEY to generate an evidence-aware brief and a draft script.
+
+## Continuity
+
+Last week's brief was read for continuity. No automated comparison was generated in template fallback.
+
+## Skit selected
+
+Format B: The Fire Payout. Template fallback is a creative draft, not a verified trend claim.

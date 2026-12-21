@@ -1,158 +1,155 @@
 {
-  "title": "Maggi Water Thanksgiving",
-  "hook": "Neighbor serves 'blessed' egusi — meat reserved for church, blessing reserved for transfer.",
+  "title": "The Fire Payout",
+  "hook": "Babe, the fire don finish. I thank God say you survive.",
   "format": "B",
   "duration_seconds": 60,
   "characters": [
-    "MAMA TOLA (40s, sharp, hustler)",
-    "PAPA EMEKA (50s, gentle, retired civil servant)"
+    "wife",
+    "husband"
   ],
   "scenes": [
     {
-      "timing": "0:00-0:04",
-      "speaker": "MAMA TOLA",
-      "dialogue": "*stirs pot, tastes, nods* Hmm. This one go sweet die.",
-      "caption_text": "Morning kitchen ritual",
-      "sfx": "pot bubbling, wooden spoon clink",
-      "image_keyword": "nigerian kitchen egusi pot morning light",
-      "text": "*stirs pot, tastes, nods* Hmm. This one go sweet die."
+      "text": "Babe, the fire don finish. I thank God say you survive.",
+      "image_keyword": "Surulere flat, Nigerian comedy scene",
+      "timing": "00:00:00-00:00:04",
+      "speaker": "WIFE",
+      "dialogue": "Babe, the fire don finish. I thank God say you survive.",
+      "caption_text": "Babe, the fire don finish. I thank God say you survive.",
+      "sfx": "distant siren"
     },
     {
-      "timing": "0:04-0:08",
-      "speaker": "PAPA EMEKA",
-      "dialogue": "*sniffs air at doorway* Aunty Tola, this scent dey wound my stomach o.",
-      "caption_text": "Neighbor follows nose",
-      "sfx": "footsteps on concrete, deep sniff",
-      "image_keyword": "doorway silhouette sniffing man",
-      "text": "*sniffs air at doorway* Aunty Tola, this scent dey wound my stomach o."
+      "text": "Na God save me. I think say everything don burn.",
+      "image_keyword": "Surulere flat, Nigerian comedy scene",
+      "timing": "00:00:04-00:00:08",
+      "speaker": "HUSBAND",
+      "dialogue": "Na God save me. I think say everything don burn.",
+      "caption_text": "Na God save me. I think say everything don burn.",
+      "sfx": "cough"
     },
     {
-      "timing": "0:08-0:12",
-      "speaker": "MAMA TOLA",
-      "dialogue": "*laughs, scoops plate* Take, my brother. No let hunger kill person for this Lagos.",
-      "caption_text": "Generous neighbor portion",
-      "sfx": "ladle splash, plate clatter",
-      "image_keyword": "hand serving egusi into plastic plate",
-      "text": "*laughs, scoops plate* Take, my brother. No let hunger kill person for this Lagos."
+      "text": "Forget the chair and TV. You dey okay?",
+      "image_keyword": "Surulere flat, Nigerian comedy scene",
+      "timing": "00:00:08-00:00:12",
+      "speaker": "WIFE",
+      "dialogue": "Forget the chair and TV. You dey okay?",
+      "caption_text": "Forget the chair and TV. You dey okay?",
+      "sfx": "soft piano"
     },
     {
-      "timing": "0:12-0:16",
-      "speaker": "PAPA EMEKA",
-      "dialogue": "*first spoon, eyes close* Ah! This egusi get soul. Your hand blessed, no be today.",
-      "caption_text": "First bite ecstasy",
-      "sfx": "loud satisfied mmmm, spoon scrape",
-      "image_keyword": "man eating egusi eyes closed delight",
-      "text": "*first spoon, eyes close* Ah! This egusi get soul. Your hand blessed, no be today."
+      "text": "I dey. Na only my slippers and phone remain.",
+      "image_keyword": "Surulere flat, Nigerian comedy scene",
+      "timing": "00:00:12-00:00:16",
+      "speaker": "HUSBAND",
+      "dialogue": "I dey. Na only my slippers and phone remain.",
+      "caption_text": "I dey. Na only my slippers and phone remain.",
+      "sfx": "sigh"
     },
     {
-      "timing": "0:16-0:20",
-      "speaker": "MAMA TOLA",
-      "dialogue": "*sits, fans with wrapper* Na small thing. We dey manage, we dey observe.",
-      "caption_text": "Humble hustler pose",
-      "sfx": "wrapper flap, distant generator hum",
-      "image_keyword": "woman fanning self wrapper Lagos kitchen",
-      "text": "*sits, fans with wrapper* Na small thing. We dey manage, we dey observe."
+      "text": "Thank God. I was shaking when I hear the news.",
+      "image_keyword": "Surulere flat, Nigerian comedy scene",
+      "timing": "00:00:16-00:00:20",
+      "speaker": "WIFE",
+      "dialogue": "Thank God. I was shaking when I hear the news.",
+      "caption_text": "Thank God. I was shaking when I hear the news.",
+      "sfx": "quiet crying"
     },
     {
-      "timing": "0:20-0:24",
-      "speaker": "PAPA EMEKA",
-      "dialogue": "Pension never drop since July. Landlord don paste quit notice two times.",
-      "caption_text": "Pension wahala shared",
-      "sfx": "heavy sigh, wall scratch",
-      "image_keyword": "man holding forehead worried",
-      "text": "Pension never drop since July. Landlord don paste quit notice two times."
+      "text": "You still come back for me, my love.",
+      "image_keyword": "Surulere flat, Nigerian comedy scene",
+      "timing": "00:00:20-00:00:24",
+      "speaker": "HUSBAND",
+      "dialogue": "You still come back for me, my love.",
+      "caption_text": "You still come back for me, my love.",
+      "sfx": "warm music"
     },
     {
-      "timing": "0:24-0:28",
-      "speaker": "MAMA TOLA",
-      "dialogue": "*nods slow* Government no send anybody. Na God we dey wait on.",
-      "caption_text": "Shared struggle nod",
-      "sfx": "generator coughs, dies",
-      "image_keyword": "two neighbors leaning wall commiserating",
-      "text": "*nods slow* Government no send anybody. Na God we dey wait on."
+      "text": "Of course. You are more important than property.",
+      "image_keyword": "Surulere flat, Nigerian comedy scene",
+      "timing": "00:00:24-00:00:28",
+      "speaker": "WIFE",
+      "dialogue": "Of course. You are more important than property.",
+      "caption_text": "Of course. You are more important than property.",
+      "sfx": "gentle gasp"
     },
     {
-      "timing": "0:28-0:32",
-      "speaker": "PAPA EMEKA",
-      "dialogue": "*slams empty plate* When this money enter, I go bless you well. No be mouth.",
-      "caption_text": "Promise to bless",
-      "sfx": "plate thump on table",
-      "image_keyword": "man pointing finger sincere promise",
-      "text": "*slams empty plate* When this money enter, I go bless you well. No be mouth."
+      "text": "I knew you loved me pass money matter.",
+      "image_keyword": "Surulere flat, Nigerian comedy scene",
+      "timing": "00:00:28-00:00:32",
+      "speaker": "HUSBAND",
+      "dialogue": "I knew you loved me pass money matter.",
+      "caption_text": "I knew you loved me pass money matter.",
+      "sfx": "soft laugh"
     },
     {
-      "timing": "0:32-0:36",
-      "speaker": "MAMA TOLA",
-      "dialogue": "*smiles, taps temple* I dey wait. God go do am. My account number dey for wall.",
-      "caption_text": "Account number ready",
-      "sfx": "chalk scribble on cement",
-      "image_keyword": "chalked account number on compound wall",
-      "text": "*smiles, taps temple* I dey wait. God go do am. My account number dey for wall."
+      "text": "Insurance says each family gets ten million. You collect?",
+      "image_keyword": "Surulere flat, Nigerian comedy scene",
+      "timing": "00:00:32-00:00:36",
+      "speaker": "WIFE",
+      "dialogue": "Insurance says each family gets ten million. You collect?",
+      "caption_text": "Insurance says each family gets ten million. You collect?",
+      "sfx": "record scratch"
     },
     {
-      "timing": "0:36-0:40",
-      "speaker": "PAPA EMEKA",
-      "dialogue": "*licks fingers* Even the meat soft like butter. You sabi cook pass my wife.",
-      "caption_text": "Meat compliment trap",
-      "sfx": "finger suck pop",
-      "image_keyword": "man licking fingers dreaming",
-      "text": "*licks fingers* Even the meat soft like butter. You sabi cook pass my wife."
+      "text": "Ten million? I never hear anything like that.",
+      "image_keyword": "Surulere flat, Nigerian comedy scene",
+      "timing": "00:00:36-00:00:40",
+      "speaker": "HUSBAND",
+      "dialogue": "Ten million? I never hear anything like that.",
+      "caption_text": "Ten million? I never hear anything like that.",
+      "sfx": "gasp"
     },
     {
-      "timing": "0:40-0:44",
-      "speaker": "MAMA TOLA",
-      "dialogue": "*freezes, eye twitch* Meat? Ah, that one...",
-      "caption_text": "Meat revelation incoming",
-      "sfx": "record scratch silence",
-      "image_keyword": "woman frozen spoon midair guilty",
-      "text": "*freezes, eye twitch* Meat? Ah, that one..."
+      "text": "You survived and still missed the payout?",
+      "image_keyword": "Surulere flat, Nigerian comedy scene",
+      "timing": "00:00:40-00:00:44",
+      "speaker": "WIFE",
+      "dialogue": "You survived and still missed the payout?",
+      "caption_text": "You survived and still missed the payout?",
+      "sfx": "dramatic sting"
     },
     {
-      "timing": "0:44-0:48",
-      "speaker": "PAPA EMEKA",
-      "dialogue": "*spoon stops mid-air* You no put meat?",
-      "caption_text": "Realization dawns",
-      "sfx": "spoon clatter plate",
-      "image_keyword": "man spoon frozen horror",
-      "text": "*spoon stops mid-air* You no put meat?"
+      "text": "I was busy trying to stay alive!",
+      "image_keyword": "Surulere flat, Nigerian comedy scene",
+      "timing": "00:00:44-00:00:48",
+      "speaker": "HUSBAND",
+      "dialogue": "I was busy trying to stay alive!",
+      "caption_text": "I was busy trying to stay alive!",
+      "sfx": "cough"
     },
     {
-      "timing": "0:48-0:52",
-      "speaker": "MAMA TOLA",
-      "dialogue": "*leans close, whisper* The meat dey fridge for my thanksgiving tomorrow. This na 'tasting' version.",
-      "caption_text": "Maggi water confession",
-      "sfx": "fridge hum, whisper echo",
-      "image_keyword": "woman whispering secret fridge background",
-      "text": "*leans close, whisper* The meat dey fridge for my thanksgiving tomorrow. This na 'tasting' version."
+      "text": "Next time, read the policy before you run out!",
+      "image_keyword": "Surulere flat, Nigerian comedy scene",
+      "timing": "00:00:48-00:00:52",
+      "speaker": "WIFE",
+      "dialogue": "Next time, read the policy before you run out!",
+      "caption_text": "Next time, read the policy before you run out!",
+      "sfx": "record scratch"
     },
     {
-      "timing": "0:52-0:56",
-      "speaker": "PAPA EMEKA",
-      "dialogue": "*stares, face shifts* So I don dey drink maggi water since?",
-      "caption_text": "Betrayal calculated",
-      "sfx": "slow blink, tension chord",
-      "image_keyword": "man calculating cold stare",
-      "text": "*stares, face shifts* So I don dey drink maggi water since?"
+      "text": "Next time? You want another fire?",
+      "image_keyword": "Surulere flat, Nigerian comedy scene",
+      "timing": "00:00:52-00:00:56",
+      "speaker": "HUSBAND",
+      "dialogue": "Next time? You want another fire?",
+      "caption_text": "Next time? You want another fire?",
+      "sfx": "nervous laugh"
     },
     {
-      "timing": "0:56-1:00",
-      "speaker": "BOTH",
-      "dialogue": "*burst into wheezing laughter* / *Mama Tola walks off* Transfer the blessing first!",
-      "caption_text": "LAGOS NO DEY CARRY LAST 😂",
-      "sfx": "loud synchronized laughter, freeze frame",
-      "image_keyword": "two neighbors laughing hysterically freeze frame",
-      "text": "*burst into wheezing laughter* / *Mama Tola walks off* Transfer the blessing first!"
+      "text": "No. I want you to read the small print, my dear.",
+      "image_keyword": "Surulere flat, Nigerian comedy scene",
+      "timing": "00:00:56-00:01:00",
+      "speaker": "WIFE",
+      "dialogue": "No. I want you to read the small print, my dear.",
+      "caption_text": "No. I want you to read the small print, my dear.",
+      "sfx": "laugh track"
     }
   ],
-  "caption": "When the 'blessing' na advance payment for maggi water egusi 😭 Lagos no dey carry last. Tag your compound neighbor!",
+  "caption": "Love is patient. But did you read the insurance policy? 😂",
   "hashtags": [
     "#NaijaComedy",
-    "#LagosLife",
-    "#CompoundWahala",
-    "#EgusiDiplomacy",
-    "#MaggiWater",
-    "#ThanksgivingLoading",
-    "#PidginComedy",
-    "#FaceMeIFaceYou"
+    "#LagosSkit",
+    "#NigerianTikTok",
+    "#NaijaSkit",
+    "#ComedySkits"
   ]
 }
