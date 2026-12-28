@@ -1,6 +1,6 @@
 # Weekly trend brief: Mama Ada Kitchen
 
-Research date: 2026-12-21
+Research date: 2026-12-28
 
 ## Source status
 
@@ -13,7 +13,7 @@ Research date: 2026-12-21
 Raw public-source response summary:
 ```json
 {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "topics": [
     "nigerian comedy skit trend",
     "naija tiktok comedy",
@@ -66,4 +66,4 @@ Last week's brief was read for continuity. No automated comparison was generated
 
 ## Skit selected
 
-Format B: The Fire Payout. Template fallback is a creative draft, not a verified trend claim.
+Format A: DNA Test at Ojuelegba. Template fallback is a creative draft, not a verified trend claim.

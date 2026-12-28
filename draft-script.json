@@ -1,150 +1,153 @@
 {
-  "title": "The Fire Payout",
-  "hook": "Babe, the fire don finish. I thank God say you survive.",
-  "format": "B",
+  "title": "DNA Test at Ojuelegba",
+  "hook": "Attention! Every baby born here must take a DNA test before boarding!",
+  "format": "A",
   "duration_seconds": 60,
   "characters": [
-    "wife",
-    "husband"
+    "announcer",
+    "Mama Titi",
+    "bus conductor",
+    "passengers",
+    "official"
   ],
   "scenes": [
     {
-      "text": "Babe, the fire don finish. I thank God say you survive.",
-      "image_keyword": "Surulere flat, Nigerian comedy scene",
+      "text": "Attention! Every baby born here must take a DNA test before boarding!",
+      "image_keyword": "Ojuelegba bus park, Nigerian comedy scene",
       "timing": "00:00:00-00:00:04",
-      "speaker": "WIFE",
-      "dialogue": "Babe, the fire don finish. I thank God say you survive.",
-      "caption_text": "Babe, the fire don finish. I thank God say you survive.",
-      "sfx": "distant siren"
-    },
-    {
-      "text": "Na God save me. I think say everything don burn.",
-      "image_keyword": "Surulere flat, Nigerian comedy scene",
-      "timing": "00:00:04-00:00:08",
-      "speaker": "HUSBAND",
-      "dialogue": "Na God save me. I think say everything don burn.",
-      "caption_text": "Na God save me. I think say everything don burn.",
-      "sfx": "cough"
-    },
-    {
-      "text": "Forget the chair and TV. You dey okay?",
-      "image_keyword": "Surulere flat, Nigerian comedy scene",
-      "timing": "00:00:08-00:00:12",
-      "speaker": "WIFE",
-      "dialogue": "Forget the chair and TV. You dey okay?",
-      "caption_text": "Forget the chair and TV. You dey okay?",
-      "sfx": "soft piano"
-    },
-    {
-      "text": "I dey. Na only my slippers and phone remain.",
-      "image_keyword": "Surulere flat, Nigerian comedy scene",
-      "timing": "00:00:12-00:00:16",
-      "speaker": "HUSBAND",
-      "dialogue": "I dey. Na only my slippers and phone remain.",
-      "caption_text": "I dey. Na only my slippers and phone remain.",
-      "sfx": "sigh"
-    },
-    {
-      "text": "Thank God. I was shaking when I hear the news.",
-      "image_keyword": "Surulere flat, Nigerian comedy scene",
-      "timing": "00:00:16-00:00:20",
-      "speaker": "WIFE",
-      "dialogue": "Thank God. I was shaking when I hear the news.",
-      "caption_text": "Thank God. I was shaking when I hear the news.",
-      "sfx": "quiet crying"
-    },
-    {
-      "text": "You still come back for me, my love.",
-      "image_keyword": "Surulere flat, Nigerian comedy scene",
-      "timing": "00:00:20-00:00:24",
-      "speaker": "HUSBAND",
-      "dialogue": "You still come back for me, my love.",
-      "caption_text": "You still come back for me, my love.",
-      "sfx": "warm music"
-    },
-    {
-      "text": "Of course. You are more important than property.",
-      "image_keyword": "Surulere flat, Nigerian comedy scene",
-      "timing": "00:00:24-00:00:28",
-      "speaker": "WIFE",
-      "dialogue": "Of course. You are more important than property.",
-      "caption_text": "Of course. You are more important than property.",
-      "sfx": "gentle gasp"
-    },
-    {
-      "text": "I knew you loved me pass money matter.",
-      "image_keyword": "Surulere flat, Nigerian comedy scene",
-      "timing": "00:00:28-00:00:32",
-      "speaker": "HUSBAND",
-      "dialogue": "I knew you loved me pass money matter.",
-      "caption_text": "I knew you loved me pass money matter.",
-      "sfx": "soft laugh"
-    },
-    {
-      "text": "Insurance says each family gets ten million. You collect?",
-      "image_keyword": "Surulere flat, Nigerian comedy scene",
-      "timing": "00:00:32-00:00:36",
-      "speaker": "WIFE",
-      "dialogue": "Insurance says each family gets ten million. You collect?",
-      "caption_text": "Insurance says each family gets ten million. You collect?",
-      "sfx": "record scratch"
-    },
-    {
-      "text": "Ten million? I never hear anything like that.",
-      "image_keyword": "Surulere flat, Nigerian comedy scene",
-      "timing": "00:00:36-00:00:40",
-      "speaker": "HUSBAND",
-      "dialogue": "Ten million? I never hear anything like that.",
-      "caption_text": "Ten million? I never hear anything like that.",
+      "speaker": "ANNOUNCER",
+      "dialogue": "Attention! Every baby born here must take a DNA test before boarding!",
+      "caption_text": "Attention! Every baby born here must take a DNA test before boarding!",
       "sfx": "gasp"
     },
     {
-      "text": "You survived and still missed the payout?",
-      "image_keyword": "Surulere flat, Nigerian comedy scene",
-      "timing": "00:00:40-00:00:44",
-      "speaker": "WIFE",
-      "dialogue": "You survived and still missed the payout?",
-      "caption_text": "You survived and still missed the payout?",
-      "sfx": "dramatic sting"
-    },
-    {
-      "text": "I was busy trying to stay alive!",
-      "image_keyword": "Surulere flat, Nigerian comedy scene",
-      "timing": "00:00:44-00:00:48",
-      "speaker": "HUSBAND",
-      "dialogue": "I was busy trying to stay alive!",
-      "caption_text": "I was busy trying to stay alive!",
-      "sfx": "cough"
-    },
-    {
-      "text": "Next time, read the policy before you run out!",
-      "image_keyword": "Surulere flat, Nigerian comedy scene",
-      "timing": "00:00:48-00:00:52",
-      "speaker": "WIFE",
-      "dialogue": "Next time, read the policy before you run out!",
-      "caption_text": "Next time, read the policy before you run out!",
+      "text": "My pikin get my nose, na my husband I no sure again!",
+      "image_keyword": "Ojuelegba bus park, Nigerian comedy scene",
+      "timing": "00:00:04-00:00:08",
+      "speaker": "MAMA TITI",
+      "dialogue": "My pikin get my nose, na my husband I no sure again!",
+      "caption_text": "My pikin get my nose, na my husband I no sure again!",
       "sfx": "record scratch"
     },
     {
-      "text": "Next time? You want another fire?",
-      "image_keyword": "Surulere flat, Nigerian comedy scene",
-      "timing": "00:00:52-00:00:56",
-      "speaker": "HUSBAND",
-      "dialogue": "Next time? You want another fire?",
-      "caption_text": "Next time? You want another fire?",
+      "text": "Oga, I only dey work here. Why una dey look my face?",
+      "image_keyword": "Ojuelegba bus park, Nigerian comedy scene",
+      "timing": "00:00:08-00:00:12",
+      "speaker": "CONDUCTOR",
+      "dialogue": "Oga, I only dey work here. Why una dey look my face?",
+      "caption_text": "Oga, I only dey work here. Why una dey look my face?",
+      "sfx": "crowd murmur"
+    },
+    {
+      "text": "I no get baby, but test my goat. E resemble my landlord!",
+      "image_keyword": "Ojuelegba bus park, Nigerian comedy scene",
+      "timing": "00:00:12-00:00:16",
+      "speaker": "PASSENGER",
+      "dialogue": "I no get baby, but test my goat. E resemble my landlord!",
+      "caption_text": "I no get baby, but test my goat. E resemble my landlord!",
+      "sfx": "goat bleat"
+    },
+    {
+      "text": "My baby born for Surulere, but him dey cry with Ajah accent!",
+      "image_keyword": "Ojuelegba bus park, Nigerian comedy scene",
+      "timing": "00:00:16-00:00:20",
+      "speaker": "MAMA TITI",
+      "dialogue": "My baby born for Surulere, but him dey cry with Ajah accent!",
+      "caption_text": "My baby born for Surulere, but him dey cry with Ajah accent!",
+      "sfx": "baby crying"
+    },
+    {
+      "text": "I just come buy pure water, I no know anybody here!",
+      "image_keyword": "Ojuelegba bus park, Nigerian comedy scene",
+      "timing": "00:00:20-00:00:24",
+      "speaker": "PASSENGER",
+      "dialogue": "I just come buy pure water, I no know anybody here!",
+      "caption_text": "I just come buy pure water, I no know anybody here!",
+      "sfx": "running footsteps"
+    },
+    {
+      "text": "Late test fee na fifty thousand!",
+      "image_keyword": "Ojuelegba bus park, Nigerian comedy scene",
+      "timing": "00:00:24-00:00:28",
+      "speaker": "ANNOUNCER",
+      "dialogue": "Late test fee na fifty thousand!",
+      "caption_text": "Late test fee na fifty thousand!",
+      "sfx": "cash register"
+    },
+    {
+      "text": "Who announce this thing?",
+      "image_keyword": "Ojuelegba bus park, Nigerian comedy scene",
+      "timing": "00:00:28-00:00:32",
+      "speaker": "CONDUCTOR",
+      "dialogue": "Who announce this thing?",
+      "caption_text": "Who announce this thing?",
+      "sfx": "whistle"
+    },
+    {
+      "text": "Conductor, bring your own birth certificate!",
+      "image_keyword": "Ojuelegba bus park, Nigerian comedy scene",
+      "timing": "00:00:32-00:00:36",
+      "speaker": "MAMA TITI",
+      "dialogue": "Conductor, bring your own birth certificate!",
+      "caption_text": "Conductor, bring your own birth certificate!",
+      "sfx": "record scratch"
+    },
+    {
+      "text": "My mama know my papa, I swear!",
+      "image_keyword": "Ojuelegba bus park, Nigerian comedy scene",
+      "timing": "00:00:36-00:00:40",
+      "speaker": "CONDUCTOR",
+      "dialogue": "My mama know my papa, I swear!",
+      "caption_text": "My mama know my papa, I swear!",
       "sfx": "nervous laugh"
     },
     {
-      "text": "No. I want you to read the small print, my dear.",
-      "image_keyword": "Surulere flat, Nigerian comedy scene",
-      "timing": "00:00:56-00:01:00",
-      "speaker": "WIFE",
-      "dialogue": "No. I want you to read the small print, my dear.",
-      "caption_text": "No. I want you to read the small print, my dear.",
+      "text": "Nobody move. I be the official DNA inspector!",
+      "image_keyword": "Ojuelegba bus park, Nigerian comedy scene",
+      "timing": "00:00:40-00:00:44",
+      "speaker": "OFFICER",
+      "dialogue": "Nobody move. I be the official DNA inspector!",
+      "caption_text": "Nobody move. I be the official DNA inspector!",
+      "sfx": "siren"
+    },
+    {
+      "text": "Conductor, you are the first person we dey test today.",
+      "image_keyword": "Ojuelegba bus park, Nigerian comedy scene",
+      "timing": "00:00:44-00:00:48",
+      "speaker": "OFFICER",
+      "dialogue": "Conductor, you are the first person we dey test today.",
+      "caption_text": "Conductor, you are the first person we dey test today.",
+      "sfx": "dramatic sting"
+    },
+    {
+      "text": "Please test the goat first!",
+      "image_keyword": "Ojuelegba bus park, Nigerian comedy scene",
+      "timing": "00:00:48-00:00:52",
+      "speaker": "CONDUCTOR",
+      "dialogue": "Please test the goat first!",
+      "caption_text": "Please test the goat first!",
+      "sfx": "goat bleat"
+    },
+    {
+      "text": "Lagos bus stop: even your excuse need evidence!",
+      "image_keyword": "Ojuelegba bus park, Nigerian comedy scene",
+      "timing": "00:00:52-00:00:56",
+      "speaker": "MAMA TITI",
+      "dialogue": "Lagos bus stop: even your excuse need evidence!",
+      "caption_text": "Lagos bus stop: even your excuse need evidence!",
       "sfx": "laugh track"
+    },
+    {
+      "text": "Follow for more wahala. Result loading!",
+      "image_keyword": "Ojuelegba bus park, Nigerian comedy scene",
+      "timing": "00:00:56-00:01:00",
+      "speaker": "ANNOUNCER",
+      "dialogue": "Follow for more wahala. Result loading!",
+      "caption_text": "Follow for more wahala. Result loading!",
+      "sfx": "meme outro"
     }
   ],
-  "caption": "Love is patient. But did you read the insurance policy? 😂",
+  "caption": "DNA test at Ojuelegba bus park? Lagos people no dey disappoint 😂",
   "hashtags": [
     "#NaijaComedy",
     "#LagosSkit",
